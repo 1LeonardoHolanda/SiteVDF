@@ -13,12 +13,13 @@
     {
       "nome": "Camisas Raglan",
       "categoria": "Vestuário",
-      "foto": "fotos/produtos/camisas-raglan-1797679967022.jpg",
+      "foto": "fotos/produtos/camisas-raglan-1797680025696.jpg",
       "fotos": [
-        "fotos/produtos/camisas-raglan-1797679967022.jpg"
+        "fotos/produtos/camisas-raglan-1797680025696.jpg",
+        "fotos/produtos/camisas-raglan-1797680027824.jpg"
       ],
       "preco": 20,
-      "descricao": "Também fabricamos!"
+      "descricao": "Camisas RAGLAN 100% poliéster.\nTambém fabricamos!"
     },
     {
       "nome": "Pijama cirúrgico",
