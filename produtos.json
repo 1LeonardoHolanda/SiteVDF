@@ -27,16 +27,16 @@
       "descricao": "Camisas RAGLAN 100% Poliéster.\n\nGaranta seu pedido!"
     },
     {
-      "nome": "Uniforme de portaria",
-      "categoria": "Condomínios",
-      "foto": "fotos/produtos/produto-7.jpg",
-      "preco": 94.9,
-      "descricao": "",
+      "nome": "Camisas Poliéster Atacado e Varejo",
+      "categoria": "Vestuário",
+      "foto": "fotos/produtos/camisas-poliester-atacado-e-varejo-1797683595852.jpg",
       "fotos": [
-        "fotos/produtos/produto-7.jpg"
+        "fotos/produtos/camisas-poliester-atacado-e-varejo-1797683595852.jpg"
       ],
-      "preco_atacado": 80.67,
-      "atacado_min": 10
+      "preco": 20,
+      "preco_atacado": 15,
+      "atacado_min": 10,
+      "descricao": "Temos camisas Poliéster\nPreço para Atacado e Varejo.\nPolo Poliéster e muito mais."
     },
     {
       "nome": "Avental de açougue",
