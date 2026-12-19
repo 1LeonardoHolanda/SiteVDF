@@ -1,14 +1,14 @@
 {
   "produtos": [
     {
-      "nome": "Avental",
-      "categoria": "Cozinha",
-      "foto": "fotos/produtos/produto-2.jpg",
-      "preco": 39.9,
-      "descricao": "",
+      "nome": "Colete de Futebol",
+      "categoria": "Esportes",
+      "foto": "fotos/produtos/colete-de-futebol-1797679910770.jpg",
       "fotos": [
-        "fotos/produtos/produto-2.jpg"
-      ]
+        "fotos/produtos/colete-de-futebol-1797679910770.jpg"
+      ],
+      "preco": 13,
+      "descricao": "Vem garantir o teu!"
     },
     {
       "nome": "Jaleco",
