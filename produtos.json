@@ -1,18 +1,6 @@
 {
   "produtos": [
     {
-      "nome": "Dólmã de cozinha",
-      "categoria": "Cozinha",
-      "foto": "fotos/produtos/produto-1.jpg",
-      "preco": 89.9,
-      "descricao": "",
-      "fotos": [
-        "fotos/produtos/produto-1.jpg"
-      ],
-      "preco_atacado": 76.42,
-      "atacado_min": 10
-    },
-    {
       "nome": "Avental",
       "categoria": "Cozinha",
       "foto": "fotos/produtos/produto-2.jpg",
