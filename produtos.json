@@ -11,14 +11,14 @@
       "descricao": "Vem garantir o teu!"
     },
     {
-      "nome": "Jaleco",
-      "categoria": "Hospitalar",
-      "foto": "fotos/produtos/produto-3.jpg",
-      "preco": 79.9,
-      "descricao": "",
+      "nome": "Camisas Raglan",
+      "categoria": "Vestuário",
+      "foto": "fotos/produtos/camisas-raglan-1797679967022.jpg",
       "fotos": [
-        "fotos/produtos/produto-3.jpg"
-      ]
+        "fotos/produtos/camisas-raglan-1797679967022.jpg"
+      ],
+      "preco": 20,
+      "descricao": "Também fabricamos!"
     },
     {
       "nome": "Pijama cirúrgico",
