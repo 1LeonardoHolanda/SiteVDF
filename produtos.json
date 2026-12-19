@@ -41,16 +41,6 @@
       ],
       "preco": 20,
       "descricao": "Está procurando um local para fazer seu fardamento?\nAcabou de encontrar!\nFaça agora mesmo seu pedido.\nCamisas em malha 100% poliéster, sublimada."
-    },
-    {
-      "nome": "Avental de açougue",
-      "categoria": "Açougues",
-      "foto": "fotos/produtos/produto-8.jpg",
-      "preco": 44.9,
-      "descricao": "",
-      "fotos": [
-        "fotos/produtos/produto-8.jpg"
-      ]
     }
   ]
 }
