@@ -39,16 +39,16 @@
       "descricao": "Temos camisas Poliéster\nPreço para Atacado e Varejo.\nPolo Poliéster e muito mais."
     },
     {
-      "nome": "Avental de açougue",
-      "categoria": "Açougues",
-      "foto": "fotos/produtos/produto-8.jpg",
-      "preco": 44.9,
-      "descricao": "",
+      "nome": "Colete de Futebol",
+      "categoria": "Esportes",
+      "foto": "fotos/produtos/colete-de-futebol-1797683696026.jpg",
       "fotos": [
-        "fotos/produtos/produto-8.jpg"
+        "fotos/produtos/colete-de-futebol-1797683696026.jpg"
       ],
-      "preco_atacado": 38.16,
-      "atacado_min": 10
+      "preco": 13,
+      "preco_atacado": 9.5,
+      "atacado_min": 10,
+      "descricao": "Colete de Futebol, garanta seu uniforme!\nPreços para Atacado e Varejo!"
     }
   ]
 }
