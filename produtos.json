@@ -22,14 +22,14 @@
       "descricao": "Camisas RAGLAN 100% poliéster.\nTambém fabricamos!"
     },
     {
-      "nome": "Pijama cirúrgico",
-      "categoria": "Hospitalar",
-      "foto": "fotos/produtos/produto-4.jpg",
-      "preco": 69.9,
-      "descricao": "",
+      "nome": "Camisas Poliéster Atacado e Varejo",
+      "categoria": "Vestuário",
+      "foto": "fotos/produtos/camisas-poliester-atacado-e-varejo-1797680097407.jpg",
       "fotos": [
-        "fotos/produtos/produto-4.jpg"
-      ]
+        "fotos/produtos/camisas-poliester-atacado-e-varejo-1797680097407.jpg"
+      ],
+      "preco": 20,
+      "descricao": "Camisas Poliéster \nVendas em Atacado e Varejo e muito mais"
     },
     {
       "nome": "Fardamento",
