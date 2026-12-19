@@ -1,16 +1,17 @@
 {
   "produtos": [
     {
-      "nome": "Uniforme de obra",
-      "categoria": "Construção civil",
-      "foto": "fotos/produtos/produto-5.jpg",
-      "preco": 99.9,
-      "descricao": "",
+      "nome": "Fardamentos em 100% Poliéster, sublimada",
+      "categoria": "Fardamento",
+      "foto": "fotos/produtos/fardamentos-em-100-poliester-sublimada-1797683234395.jpg",
       "fotos": [
-        "fotos/produtos/produto-5.jpg"
+        "fotos/produtos/fardamentos-em-100-poliester-sublimada-1797683234395.jpg",
+        "fotos/produtos/fardamentos-em-100-poliester-sublimada-1797683236167.jpg"
       ],
-      "preco_atacado": 84.92,
-      "atacado_min": 10
+      "preco": 20,
+      "preco_atacado": 15,
+      "atacado_min": 10,
+      "descricao": "Está procurando um local para fazer seu fardamento?\nAcabou de encontrar!\nFaça agora mesmo seu pedido.\nCamisas em malha 100% poliéster, sublimada."
     },
     {
       "nome": "Camisa social",
