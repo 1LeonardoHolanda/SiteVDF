@@ -1,18 +1,6 @@
 {
   "produtos": [
     {
-      "nome": "Avental",
-      "categoria": "Cozinha",
-      "foto": "fotos/produtos/produto-2.jpg",
-      "preco": 39.9,
-      "descricao": "",
-      "fotos": [
-        "fotos/produtos/produto-2.jpg"
-      ],
-      "preco_atacado": 33.91,
-      "atacado_min": 10
-    },
-    {
       "nome": "Jaleco",
       "categoria": "Hospitalar",
       "foto": "fotos/produtos/produto-3.jpg",
