@@ -14,16 +14,17 @@
       "descricao": "Está procurando um local para fazer seu fardamento?\nAcabou de encontrar!\nFaça agora mesmo seu pedido.\nCamisas em malha 100% poliéster, sublimada."
     },
     {
-      "nome": "Camisa social",
-      "categoria": "Escritórios",
-      "foto": "fotos/produtos/produto-6.jpg",
-      "preco": 74.9,
-      "descricao": "",
+      "nome": "Camisas RAGLAN",
+      "categoria": "Vestuário",
+      "foto": "fotos/produtos/camisas-raglan-1797683518719.jpg",
       "fotos": [
-        "fotos/produtos/produto-6.jpg"
+        "fotos/produtos/camisas-raglan-1797683518719.jpg",
+        "fotos/produtos/camisas-raglan-1797683520788.jpg"
       ],
-      "preco_atacado": 63.67,
-      "atacado_min": 10
+      "preco": 20,
+      "preco_atacado": 15,
+      "atacado_min": 10,
+      "descricao": "Camisas RAGLAN 100% Poliéster.\n\nGaranta seu pedido!"
     },
     {
       "nome": "Uniforme de portaria",
