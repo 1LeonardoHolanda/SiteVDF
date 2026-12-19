@@ -31,14 +31,15 @@
       ]
     },
     {
-      "nome": "Uniforme de obra",
-      "categoria": "Construção civil",
-      "foto": "fotos/produtos/produto-5.jpg",
-      "preco": 99.9,
-      "descricao": "",
+      "nome": "Fardamento",
+      "categoria": "Geral",
+      "foto": "fotos/produtos/fardamento-1797679844044.jpg",
       "fotos": [
-        "fotos/produtos/produto-5.jpg"
-      ]
+        "fotos/produtos/fardamento-1797679844044.jpg",
+        "fotos/produtos/fardamento-1797679846058.jpg"
+      ],
+      "preco": 20,
+      "descricao": "Está procurando um local para fazer seu fardamento?\nAcabou de encontrar!\nFaça agora mesmo seu pedido.\nCamisas em malha 100% poliéster, sublimada."
     },
     {
       "nome": "Uniforme de portaria",
