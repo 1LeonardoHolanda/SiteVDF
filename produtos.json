@@ -43,16 +43,6 @@
       "descricao": "Está procurando um local para fazer seu fardamento?\nAcabou de encontrar!\nFaça agora mesmo seu pedido.\nCamisas em malha 100% poliéster, sublimada."
     },
     {
-      "nome": "Uniforme de portaria",
-      "categoria": "Condomínios",
-      "foto": "fotos/produtos/produto-7.jpg",
-      "preco": 94.9,
-      "descricao": "",
-      "fotos": [
-        "fotos/produtos/produto-7.jpg"
-      ]
-    },
-    {
       "nome": "Avental de açougue",
       "categoria": "Açougues",
       "foto": "fotos/produtos/produto-8.jpg",
