@@ -1,0 +1,84 @@
+{
+  "produtos": [
+    {
+      "nome": "Dólmã de cozinha",
+      "categoria": "Cozinha",
+      "foto": "fotos/produtos/produto-1.jpg",
+      "preco": 89.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-1.jpg"
+      ]
+    },
+    {
+      "nome": "Avental",
+      "categoria": "Cozinha",
+      "foto": "fotos/produtos/produto-2.jpg",
+      "preco": 39.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-2.jpg"
+      ]
+    },
+    {
+      "nome": "Jaleco",
+      "categoria": "Hospitalar",
+      "foto": "fotos/produtos/produto-3.jpg",
+      "preco": 79.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-3.jpg"
+      ]
+    },
+    {
+      "nome": "Pijama cirúrgico",
+      "categoria": "Hospitalar",
+      "foto": "fotos/produtos/produto-4.jpg",
+      "preco": 69.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-4.jpg"
+      ]
+    },
+    {
+      "nome": "Uniforme de obra",
+      "categoria": "Construção civil",
+      "foto": "fotos/produtos/produto-5.jpg",
+      "preco": 99.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-5.jpg"
+      ]
+    },
+    {
+      "nome": "Camisa social",
+      "categoria": "Escritórios",
+      "foto": "fotos/produtos/produto-6.jpg",
+      "preco": 74.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-6.jpg"
+      ]
+    },
+    {
+      "nome": "Uniforme de portaria",
+      "categoria": "Condomínios",
+      "foto": "fotos/produtos/produto-7.jpg",
+      "preco": 94.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-7.jpg"
+      ]
+    },
+    {
+      "nome": "Avental de açougue",
+      "categoria": "Açougues",
+      "foto": "fotos/produtos/produto-8.jpg",
+      "preco": 44.9,
+      "descricao": "",
+      "fotos": [
+        "fotos/produtos/produto-8.jpg"
+      ]
+    }
+  ]
+}
