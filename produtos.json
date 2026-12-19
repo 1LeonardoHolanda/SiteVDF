@@ -41,16 +41,6 @@
       ]
     },
     {
-      "nome": "Camisa social",
-      "categoria": "Escritórios",
-      "foto": "fotos/produtos/produto-6.jpg",
-      "preco": 74.9,
-      "descricao": "",
-      "fotos": [
-        "fotos/produtos/produto-6.jpg"
-      ]
-    },
-    {
       "nome": "Uniforme de portaria",
       "categoria": "Condomínios",
       "foto": "fotos/produtos/produto-7.jpg",
