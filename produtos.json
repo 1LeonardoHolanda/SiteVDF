@@ -1,18 +1,6 @@
 {
   "produtos": [
     {
-      "nome": "Pijama cirúrgico",
-      "categoria": "Hospitalar",
-      "foto": "fotos/produtos/produto-4.jpg",
-      "preco": 69.9,
-      "descricao": "",
-      "fotos": [
-        "fotos/produtos/produto-4.jpg"
-      ],
-      "preco_atacado": 59.42,
-      "atacado_min": 10
-    },
-    {
       "nome": "Uniforme de obra",
       "categoria": "Construção civil",
       "foto": "fotos/produtos/produto-5.jpg",
